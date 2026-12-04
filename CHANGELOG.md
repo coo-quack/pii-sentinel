@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.4 (2026-12-05)
+
+The model weights are unchanged from v0.5.0.
+
+- Update transformers to 5.25.1 (#116, #117) and regex to 2026.12.2 (#114, #118).
+- Update the CI action astral-sh/setup-uv to 10.4.2 (#115, #119) and run lock file maintenance (#113).
+
 ## v0.6.3 (2026-11-28)
 
 The model weights are unchanged from v0.5.0.
