@@ -964,7 +964,7 @@ wheels = [
 
 [[package]]
 name = "pii-sentinel"
-version = "0.6.4"
+version = "0.6.5"
 source = { editable = "." }
 dependencies = [
     { name = "regex" },

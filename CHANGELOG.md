@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.5 (2026-12-10)
+
+The model weights are unchanged from v0.5.0.
+
+- Update transformers to 5.27.0 (#124, #127) and regex to 2026.12.6 (#126).
+- Run lock file maintenance (#125).
+
 ## v0.6.4 (2026-12-05)
 
 The model weights are unchanged from v0.5.0.
