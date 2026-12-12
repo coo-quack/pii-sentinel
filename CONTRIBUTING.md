@@ -86,7 +86,8 @@ hf upload coo-quack/mmBERT-pii-sentinel models/mmBERT-pii-sentinel . --revision 
   $(awk '{printf " --include %s", $2}' model.sha256)
 ```
 
-When bumping a version, open a PR from `develop` → `main` with:
+For a regular release, land the items below on `develop` with a preparation PR (`chore/release-vX.Y.Z` → `develop`,
+titled `chore: release vX.Y.Z`), then open the release PR from `develop` → `main`, which carries those items to `main`:
 
 1. Update `version` in `pyproject.toml`
 2. Add a `## vX.Y.Z (YYYY-MM-DD)` section to `CHANGELOG.md`
@@ -108,7 +109,7 @@ of the package runs. Never move or delete a released tag on the Hub.
 
 ## Pull Requests
 
-- Feature PRs target `develop`, release/hotfix PRs target `main`
+- Feature PRs and release preparation PRs target `develop`; release and hotfix PRs target `main`
 - Follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `ci:`, `chore:`)
 - Keep the CI job names (`audit`, `lint`, `test`) unchanged: they are required status checks managed in coo-quack/iac
 
