@@ -1,10 +1,11 @@
 # Changelog
 
-## v0.6.6 (2026-12-11)
+## v0.6.6 (2026-12-12)
 
 The model weights are unchanged from v0.5.0.
 
-- Update regex to 2026.12.8 (#131).
+- Update regex to 2026.12.10 (#131, #135).
+- Update the development tool ruff to 0.17.7 (#134).
 
 ## v0.6.5 (2026-12-10)
 
