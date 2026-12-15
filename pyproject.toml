@@ -1,6 +1,6 @@
 [project]
 name = "pii-sentinel"
-version = "0.6.6"
+version = "0.6.7"
 description = "Multilingual PII detector: span labelling and document sensitivity, fine-tuned from mmBERT-base"
 readme = "README.md"
 license = "MIT"
@@ -8,7 +8,7 @@ license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 requires-python = ">=3.12"
 dependencies = [
   "torch==2.15.0",
-  "transformers==5.27.0",
+  "transformers==5.27.1",
   "safetensors==0.8.0",
   "regex==2026.12.10",
 ]
