@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.7 (2026-12-15)
+
+The model weights are unchanged from v0.5.0.
+
+- Update transformers to 5.27.1 (#139).
+
 ## v0.6.6 (2026-12-12)
 
 The model weights are unchanged from v0.5.0.
