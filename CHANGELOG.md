@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.6.8 (2026-12-20)
+
+The model weights are unchanged from v0.5.0.
+
+- Update torch to 2.16.0 (#145) and regex to 2026.12.19 (#147).
+- Update the development tools mypy to 2.5.0 (#143) and ruff to 0.17.8 (#144).
+- Update the CI action actions/create-github-app-token to 3.5.0 (#146).
+
 ## v0.6.7 (2026-12-15)
 
 The model weights are unchanged from v0.5.0.
