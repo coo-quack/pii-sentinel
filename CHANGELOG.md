@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.9 (2026-12-29)
+
+The model weights are unchanged from v0.5.0.
+
+- Update regex to 2026.12.31 (#152, #153, #154, #155).
+- Run lock file maintenance (#151).
+
 ## v0.6.8 (2026-12-20)
 
 The model weights are unchanged from v0.5.0.
