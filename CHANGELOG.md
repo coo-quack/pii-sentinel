@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.10 (2027-01-01)
+
+The model weights are unchanged from v0.5.0.
+
+- Update regex to 2026.12.32 (#159).
+
 ## v0.6.9 (2026-12-29)
 
 The model weights are unchanged from v0.5.0.
